@@ -7,6 +7,10 @@ Base.metadata.create_all(bind = engine)
 
 app = FastAPI()
 
+@app.get("/")
+def read_route():
+    return {"OK"}
+
 #Dependency for DB Session
 
 def get_db():
